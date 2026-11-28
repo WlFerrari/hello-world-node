@@ -1,0 +1,9 @@
+{
+  "name": "hello-world-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicação Hello World em Node.js com Docker e GitHub Actions",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
